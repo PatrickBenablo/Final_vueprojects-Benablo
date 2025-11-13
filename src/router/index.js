@@ -7,7 +7,7 @@ import PlayerDetail from '../views/PlayerDetail.vue'
 const routes = [
   { path: '/', name: 'LandingPage', component: LandingPage },
   { path: '/players', name: 'PlayersPage', component: PlayersPage },
-  { path: '/players/new', name: 'AddplayerPage', component: AddplayerPage },
+  { path: '/players/new', name: 'AddPlayer', component: AddplayerPage },
   { path: '/players/:id', name: 'PlayerDetail', component: PlayerDetail, props: true },
   { path: '/:pathMatch(.*)*', redirect: '/' }
 ]
